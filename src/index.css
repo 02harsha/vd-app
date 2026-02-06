@@ -1,0 +1,159 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #213547;
+  background-color: #fce7f3; /* Soft pink background */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  justify-content: center;
+}
+
+/* Card Container */
+.card-container {
+  background-color: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 40px;
+  width: 400px; /* Fixed width for card-like appearance */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: left;
+}
+
+/* Card Header */
+.card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-header h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #000;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  width: fit-content;
+}
+
+/* Component specific badges - approximating colors from screenshot */
+.card-header .badge {
+  background-color: #fbcfe8; /* Light pink */
+  color: #be185d; /* Dark pink text */
+}
+
+/* Content Groups */
+.info-group {
+  margin-bottom: 16px;
+}
+
+.info-group label {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #6b7280;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.info-group p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.description-text {
+  font-size: 16px;
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+/* Symptoms List */
+.symptoms-list {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.symptoms-list li {
+  margin-bottom: 8px;
+  color: #374151;
+}
+
+/* Buttons */
+.primary-button {
+  background-color: #f43f5e; /* Rose 500 */
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.primary-button:hover {
+  background-color: #e11d48; /* Rose 600 */
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+}
+
+.secondary-button {
+  background-color: #f3f4f6;
+  color: #374151;
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+}
+
+.secondary-button:hover {
+  background-color: #e5e7eb;
+}
+
+/* Final Recommendation specific */
+.question-text {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-bottom: 0;
+}
+
+.recommendation-list p {
+    margin: 4px 0;
+    color: #374151;
+}
